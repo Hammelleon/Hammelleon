@@ -30,6 +30,22 @@ Some of our tools we publish **free and open** — they are our showcase, proof 
 | PocketFin | Fully local personal finance — no bank sync, no cloud, your numbers stay home | 🔨 In the workshop |
 | Production Control Suite | Monitoring, inventory & materials accounting, sales, quality control and staff time/payroll for a large manufacturing enterprise — built around the client's own process | 🔒 Private · built on request — we can build one for you |
 
+## In development — what these projects are
+
+The 🔨 projects above are not vapourware announcements: each one is in active, hands-on development and testing right now. Shortly, what each is and how it is being built:
+
+- **Offline Ark** — an offline knowledge kit for native Windows (no WSL, no Docker): Wikipedia and reference libraries via Kiwix, books (Calibre), courses (Kolibri), world maps (Protomaps) and a light local AI (Ollama 7B-class) that answers from the downloaded bases. Its own content manager lets you search, download only the knowledge base you need, listen to it read aloud — and delete a base in one click when you are done. In development; will be published free when it passes live testing.
+- **Auto 3D** — photo → print-ready 3D figurine preparation for FDM/resin printing: mesh cleanup, cuts, connectors and one-click presets, designed so a non-technical operator can run it. Developed in the open workshop, version by version, tested on real prints.
+- **Smart Video Factory** — a fully local AI video pipeline: script → storyboard → generated scenes → narrated, edited finished video. Zero cloud, runs on the owner's GPU (rented 4090/5090-class hardware for heavy renders). Built and used in production for real channels.
+- **WORD 3D** — text, SVG or a photo → volumetric LED sign letters with rim and mounting flange, ready to 3D-print. A working tool being hardened to the standard of a paid marketplace product.
+- **PocketFin** — fully local personal finance: no bank sync, no cloud, your numbers stay on your machine. Offline import of statements, categories that learn from your corrections, a rule-based local finance assistant. In design/development; first builds go to real users for testing.
+
+When a project is ready, it moves to a public repository with a full README, screenshots and a release — like Nagolos did.
+
+## Support the work
+
+The showcase tools (Nagolos, and Offline Ark when it ships) are **free**. If one of them saved you time or money and you want to support development, you can send any amount via **PayPal: vishnikmax@gmail.com** — thank you. Support is always optional and never unlocks anything: free stays free.
+
 ## Principles
 
 - **Local first.** Offline is a feature, not a limitation.
@@ -62,3 +78,5 @@ Some of our tools we publish **free and open** — they are our showcase, proof 
 Есть и закрытые проекты: например, система мониторинга, учёта материалов и продукции, продаж, контроля качества и учёта рабочего времени для крупного производственного предприятия. Такие системы мы строим под заказ — под процесс конкретного клиента.
 
 📧 mvsoftwarestudio.tb@gmail.com
+
+**Поддержать разработку:** витринные инструменты (Nagolos, а когда выйдет — и Offline Ark) бесплатны. Если какой-то из них сэкономил вам время или деньги, поддержать разработку можно через **PayPal: vishnikmax@gmail.com**. Поддержка всегда добровольна и ничего не «открывает» — бесплатное остаётся бесплатным. Спасибо!
