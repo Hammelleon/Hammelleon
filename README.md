@@ -13,6 +13,9 @@ Some of our tools we publish **free and open** — they are our showcase, proof 
 
 - Custom software for small business and manufacturing
 - IT implementation & workflow automation — modernize what you have instead of overpaying for what you don't need
+- **Equipment installation & commissioning** — sensors, measuring instruments, workstations, networking
+- **Engineering & fabrication in-house** — design work, welding, cutting, drilling, assembly. The hands are ours, not outsourced: if a project needs a bracket, a mount or a modified machine, we make it
+- **Full-cycle delivery** — one partner from the first sketch to a running system in production: software + hardware + installation + staff training + handover
 - Staff training on the tools we ship
 
 ## Projects
@@ -47,7 +50,13 @@ Some of our tools we publish **free and open** — they are our showcase, proof 
 
 Часть наших инструментов мы публикуем **бесплатно и открыто** — это наша витрина и доказательство, как мы строим. А программы под заказ, внедрение и коммерческие продукты — это **платная работа**: цена честная, фиксированная и согласована до начала, без подписок и поминутных счётчиков после.
 
-Услуги: программы под заказ для малого бизнеса и производства; внедрение и автоматизация — модернизируем то, что есть, вместо переплаты за то, что не нужно; обучение персонала.
+Услуги — не только софт. Мы ведём проект целиком, от программы до ввода в эксплуатацию:
+
+- программы под заказ для малого бизнеса и производства;
+- внедрение и автоматизация — модернизируем то, что есть, вместо переплаты за то, что не нужно;
+- **установка и пусконаладка оборудования** — датчики, измерительные приборы, рабочие места, сети;
+- **инженерные и конструкторские работы своими руками** — проектирование, сварка, резка, сверление, сборка: если проекту нужен кронштейн, крепёж или доработка станка — мы делаем сами, а не ищем подрядчика;
+- **сопровождение от начала до конца** — один партнёр от первого эскиза до работающей системы на производстве, плюс обучение персонала.
 
 Есть и закрытые проекты: например, система мониторинга, учёта материалов и продукции, продаж, контроля качества и учёта рабочего времени для крупного производственного предприятия. Такие системы мы строим под заказ — под процесс конкретного клиента.
 
