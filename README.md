@@ -16,7 +16,7 @@ We look for where the paid cloud is weakest — per-minute pricing, no offline m
 
 | Project | What it is | Status |
 |---|---|---|
-| [Udarnik](https://github.com/Hammelleon/udarnik) | Dictionary-first word stress for Russian & Ukrainian TTS voice-over — correct accents you can fix in one click, fully local | 🟢 Public, in active development |
+| [Nagolos](https://github.com/Hammelleon/nagolos) | Dictionary-first word stress for Russian & Ukrainian TTS voice-over — correct accents you can fix in one click, fully local | 🟢 Public, in active development |
 | Auto 3D | Photo → print-ready 3D figurine preparation, one-click presets for the operator | 🔨 In the workshop |
 | Smart Video Factory | Local AI video pipeline: script → finished narrated video, zero cloud | 🔨 In the workshop |
 | WORD 3D | Text / SVG / photo → volumetric LED sign letters ready to print | 🔨 In the workshop |
@@ -38,6 +38,6 @@ We look for where the paid cloud is weakest — per-minute pricing, no offline m
 
 **MV Software Studio** — бесплатный локальный софт без подписок, из Тандер-Бея, Онтарио. Мы ищем, где платное облако слабее всего — поминутная оплата, нет офлайна, нет контроля над своими данными, — и делаем бесплатный локальный ответ. Наши программы работают на *вашем* компьютере и не просят подписку. Никогда.
 
-Услуги: программы под заказ для малого бизнеса и производства, внедрение и автоматизация, обучение персонала. Проекты — в таблице выше, первый публичный — [Udarnik](https://github.com/Hammelleon/udarnik): ударения для озвучки, которые правятся в один клик.
+Услуги: программы под заказ для малого бизнеса и производства, внедрение и автоматизация, обучение персонала. Проекты — в таблице выше, первый публичный — [Nagolos](https://github.com/Hammelleon/nagolos): ударения для озвучки, которые правятся в один клик.
 
 📧 vishnikmax@gmail.com
