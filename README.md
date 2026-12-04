@@ -38,7 +38,7 @@ Some of our tools we publish **free and open** — they are our showcase, proof 
 
 ## Contact
 
-📧 vishnikmax@gmail.com — custom builds, implementation, questions about the projects.
+📧 mvsoftwarestudio.tb@gmail.com — custom builds, implementation, questions about the projects.
 
 ---
 
@@ -60,4 +60,4 @@ Some of our tools we publish **free and open** — they are our showcase, proof 
 
 Есть и закрытые проекты: например, система мониторинга, учёта материалов и продукции, продаж, контроля качества и учёта рабочего времени для крупного производственного предприятия. Такие системы мы строим под заказ — под процесс конкретного клиента.
 
-📧 vishnikmax@gmail.com
+📧 mvsoftwarestudio.tb@gmail.com
