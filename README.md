@@ -2,21 +2,24 @@
 
 # MV Software Studio
 
-**Free, local, offline-first software** — built in Thunder Bay, Ontario, Canada by Maksym Vyshnyk, engineer-programmer.
+**Local, offline-first software — and honest modernization for less.**
+Thunder Bay, Ontario, Canada. Maksym Vyshnyk, engineer-programmer.
 
-We look for where the paid cloud is weakest — per-minute pricing, no offline mode, no control over your own data — and build the free local answer. Our tools run on *your* computer, with *your* data, and no subscription. Ever.
+We look for workflows that are overcomplicated and overpriced — per-minute cloud meters, subscription rent, tools that stop working when the internet does — and rebuild them **simpler, local, and cheaper to run**. What can be automated, we automate; what can run on your own computer, runs on your own computer.
+
+Some of our tools we publish **free and open** — they are our showcase, proof of how we build. Custom software, implementation and commercial products are **paid work** — priced honestly and agreed upfront, with no subscriptions and no per-minute meters afterwards.
 
 ## Services
 
 - Custom software for small business and manufacturing
-- IT implementation & workflow automation
+- IT implementation & workflow automation — modernize what you have instead of overpaying for what you don't need
 - Staff training on the tools we ship
 
 ## Projects
 
 | Project | What it is | Status |
 |---|---|---|
-| [Nagolos](https://github.com/Hammelleon/nagolos) | Dictionary-first word stress for Russian & Ukrainian TTS voice-over — correct accents you can fix in one click, fully local | 🟢 Public, in active development |
+| [Nagolos](https://github.com/Hammelleon/nagolos) | Dictionary-first word stress for Russian & Ukrainian TTS voice-over — correct accents you can fix in one click, fully local | 🟢 Public showcase, in active development |
 | Auto 3D | Photo → print-ready 3D figurine preparation, one-click presets for the operator | 🔨 In the workshop |
 | Smart Video Factory | Local AI video pipeline: script → finished narrated video, zero cloud | 🔨 In the workshop |
 | WORD 3D | Text / SVG / photo → volumetric LED sign letters ready to print | 🔨 In the workshop |
@@ -25,7 +28,8 @@ We look for where the paid cloud is weakest — per-minute pricing, no offline m
 ## Principles
 
 - **Local first.** Offline is a feature, not a limitation.
-- **No subscriptions.** You buy a tool or a service — you don't rent your own workflow back.
+- **Simpler = cheaper.** We cut the overpriced parts, not the quality.
+- **No subscriptions, no per-minute meters.** A fixed, honest price — agreed before the work starts.
 - **Clean licenses only.** Open components we build on are CC0 / MIT / BSD / Apache-2.0, credited in every project.
 
 ## Contact
@@ -36,8 +40,12 @@ We look for where the paid cloud is weakest — per-minute pricing, no offline m
 
 ## По-русски
 
-**MV Software Studio** — бесплатный локальный софт без подписок, из Тандер-Бея, Онтарио. Мы ищем, где платное облако слабее всего — поминутная оплата, нет офлайна, нет контроля над своими данными, — и делаем бесплатный локальный ответ. Наши программы работают на *вашем* компьютере и не просят подписку. Никогда.
+**MV Software Studio** — локальный софт и честная модернизация за меньшие деньги. Тандер-Бей, Онтарио, Канада.
 
-Услуги: программы под заказ для малого бизнеса и производства, внедрение и автоматизация, обучение персонала. Проекты — в таблице выше, первый публичный — [Nagolos](https://github.com/Hammelleon/nagolos): ударения для озвучки, которые правятся в один клик.
+Мы ищем процессы, которые усложнили и переоценили — поминутные тарифы облаков, подписочный «арендный» софт, инструменты, умирающие без интернета, — и пересобираем их **проще, локально и дешевле в работе**. Что можно автоматизировать — автоматизируем; что может работать на вашем компьютере — работает на вашем компьютере.
+
+Часть наших инструментов мы публикуем **бесплатно и открыто** — это наша витрина и доказательство, как мы строим. А программы под заказ, внедрение и коммерческие продукты — это **платная работа**: цена честная, фиксированная и согласована до начала, без подписок и поминутных счётчиков после.
+
+Услуги: программы под заказ для малого бизнеса и производства; внедрение и автоматизация — модернизируем то, что есть, вместо переплаты за то, что не нужно; обучение персонала.
 
 📧 vishnikmax@gmail.com
