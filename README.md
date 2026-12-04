@@ -24,6 +24,7 @@ Some of our tools we publish **free and open** — they are our showcase, proof 
 | Smart Video Factory | Local AI video pipeline: script → finished narrated video, zero cloud | 🔨 In the workshop |
 | WORD 3D | Text / SVG / photo → volumetric LED sign letters ready to print | 🔨 In the workshop |
 | PocketFin | Fully local personal finance — no bank sync, no cloud, your numbers stay home | 🔨 In the workshop |
+| Production Control Suite | Monitoring, inventory & materials accounting, sales, quality control and staff time/payroll for a large manufacturing enterprise — built around the client's own process | 🔒 Private · built on request — we can build one for you |
 
 ## Principles
 
@@ -47,5 +48,7 @@ Some of our tools we publish **free and open** — they are our showcase, proof 
 Часть наших инструментов мы публикуем **бесплатно и открыто** — это наша витрина и доказательство, как мы строим. А программы под заказ, внедрение и коммерческие продукты — это **платная работа**: цена честная, фиксированная и согласована до начала, без подписок и поминутных счётчиков после.
 
 Услуги: программы под заказ для малого бизнеса и производства; внедрение и автоматизация — модернизируем то, что есть, вместо переплаты за то, что не нужно; обучение персонала.
+
+Есть и закрытые проекты: например, система мониторинга, учёта материалов и продукции, продаж, контроля качества и учёта рабочего времени для крупного производственного предприятия. Такие системы мы строим под заказ — под процесс конкретного клиента.
 
 📧 vishnikmax@gmail.com
