@@ -22,7 +22,7 @@ Some of our tools we publish **free and open** — they are our showcase, proof 
 
 | Project | What it is | Status |
 |---|---|---|
-| [Nagolos](https://github.com/Hammelleon/nagolos) | Dictionary-first word stress for Russian & Ukrainian TTS voice-over — correct accents you can fix in one click, fully local | 🟢 Public showcase, in active development |
+| [Nagolos](https://github.com/Hammelleon/nagolos) | Free local voice-over studio: dictionary-first word stress for Russian & Ukrainian TTS — correct accents you can fix in one click; Video mode in development dubs a finished video right inside the app | 🟢 Public showcase, in active development |
 | Offline Ark | Offline knowledge kit for Windows: Wikipedia, books, courses, maps and local AI — no internet, no cloud | 🔒 Private · in development |
 | Auto 3D | Photo → print-ready 3D figurine preparation, one-click presets for the operator | 🔨 In the workshop |
 | Smart Video Factory | Local AI video pipeline: script → finished narrated video, zero cloud | 🔨 In the workshop |
