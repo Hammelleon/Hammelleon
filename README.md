@@ -52,7 +52,7 @@ The showcase tools (Nagolos, and Offline Ark when it ships) are **free**. If one
 - **Local first.** Offline is a feature, not a limitation.
 - **Simpler = cheaper.** We cut the overpriced parts, not the quality.
 - **No subscriptions, no per-minute meters.** A fixed, honest price — agreed before the work starts.
-- **Clean licenses only.** Open components we build on are CC0 / MIT / BSD / Apache-2.0, credited in every project.
+- **Clear licensing.** Open-source components are credited in every project and keep their own licenses.
 
 ## Contact
 
